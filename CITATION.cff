@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use or reference this research software, please cite the official Zenodo record."
+title: "AI_ORZO_ITALIA GraphSAGE GEO-V2 – Software for Barley Yield Prediction in Italy"
+type: software
+authors:
+  - family-names: Cocozza
+    given-names: Luigi
+    affiliation: "CREA - Research Centre for Genomics and Bioinformatics"
+    orcid: "https://orcid.org/0009-0004-5698-0287"
+version: "GEO-V2"
+date-released: "2026-11-16"
+doi: "10.5281/zenodo.24273321"
+url: "https://zenodo.org/records/24273321"
+repository: "https://github.com/luigicocozza/AI_ORZO_ITALIA"
+abstract: >-
+  AI_ORZO_ITALIA GraphSAGE GEO-V2 is research software
+  for exploratory barley yield prediction across
+  geographical locations in Italy. The system integrates
+  historical agronomic observations, cultivar information,
+  geographical relationships and meteorological data
+  using a pretrained GraphSAGE graph neural network.
+  The documented retrospective cold-start evaluation
+  includes 1322 observational UNIT records across
+  13 Italian experimental sites. This evaluation
+  does not constitute independent external validation
+  on previously unobserved municipalities.
+keywords:
+  - Artificial Intelligence
+  - Machine Learning
+  - Deep Learning
+  - Graph Neural Networks
+  - GraphSAGE
+  - Barley Yield Prediction
+  - Hordeum vulgare
+  - Precision Agriculture
+  - Agricultural Data Science
+  - Data Fusion
+  - ERA5
+  - Geographical Generalization
+  - Scientific Computing
+license-url: "https://zenodo.org/records/24273321"
